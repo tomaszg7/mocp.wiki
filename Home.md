@@ -14,6 +14,7 @@ This fork tries to follow closely upstream development but includes several expe
 1. Playlist behaviour changes - possibility to automatically enable shuffle for playlist and exporting relative playlists
 1. Inotify support
 
-There is also a branch "speex" which introduces two new resampling methods: one is using speex and the other soxr.
+#Branches
 
-The branch "ratings" includes song rating support pulled from https://github.com/hilgenberg/moc
+* speex - introduces two new resampling methods: one is using speex and the other soxr.
+* ratings - includes song rating support pulled from https://github.com/hilgenberg/moc.

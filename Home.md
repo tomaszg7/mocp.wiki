@@ -1,6 +1,6 @@
 This fork tries to follow closely upstream development but includes several experimental features.
 
-#List of major changes in master branch
+# List of major changes in master branch
 
 1. Native Opus decoder using libopusfile
 1. Reworked audio formats including support for 32 bit samples, higher configurability of allowed formats and configure time restriction of float computing for machines w/o FPU
@@ -14,7 +14,7 @@ This fork tries to follow closely upstream development but includes several expe
 1. Playlist behaviour changes - possibility to automatically enable shuffle for playlist and exporting relative playlists
 1. Inotify support
 
-#Branches
+# Branches
 
 * speex - introduces two new resampling methods: one is using speex and the other soxr.
 * ratings - includes song rating support pulled from https://github.com/hilgenberg/moc.
